@@ -1,6 +1,6 @@
 // Рози и буквы — офлайн-режим.
 // Сначала пробуем сеть (чтобы обновления приходили сразу), без интернета берём из кэша.
-const CACHE = 'rozi-1.2';
+const CACHE = 'rozi-1.2.2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
